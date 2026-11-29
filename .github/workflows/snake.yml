@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+ name: Generate Snake Animation
 
 on:
   schedule:
@@ -9,20 +9,23 @@ on:
 jobs:
   generate:
 
-    runs-on: ubuntu-latest
-
     permissions:
       contents: write
 
+    runs-on: ubuntu-latest
+
     steps:
 
-      - uses: Platane/snk@v3
+      - name: Generate Snake
+        uses: Platane/snk@v3
         with:
           github_user_name: ilhamfachrudin-24
           outputs: |
             dist/github-contribution-grid-snake.svg
 
-      - uses: EndBug/add-and-commit@v9
+      - name: Deploy Snake
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          message: "Generate snake animation"
-          add: "dist/github-contribution-grid-snake.svg"
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
