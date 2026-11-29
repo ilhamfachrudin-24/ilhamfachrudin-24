@@ -1,21 +1,19 @@
- name: Generate Snake Animation
+name: Generate Snake Animation
 
 on:
+  workflow_dispatch:
+
   schedule:
     - cron: "0 */12 * * *"
 
-  workflow_dispatch:
+permissions:
+  contents: write
 
 jobs:
   generate:
-
-    permissions:
-      contents: write
-
     runs-on: ubuntu-latest
 
     steps:
-
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
