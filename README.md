@@ -205,8 +205,6 @@ Currently focusing on:
 
 ---
 
----
-
 # 🚀 Featured Projects
 
 <div align="center">
@@ -335,8 +333,6 @@ https://github.com/ilhamfachrudin-24
 <img src="https://raw.githubusercontent.com/ilhamfachrudin-24/ilhamfachrudin-24/output/github-contribution-grid-snake.svg"/>
 
 </div>
-
----
 
 ---
 
