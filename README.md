@@ -6,9 +6,9 @@
 
 <div align="center">
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm Ilham
+# 👋 Hi, I'm Ilham Fachrudin
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=900&lines=AI+Content+Creator;Copywriter;Web3+Builder;AI+Automation+Developer;Full+Stack+Developer;Building+Digital+Products+with+AI"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=AI+Content+Creator;Professional+Copywriter;Web3+Builder;AI+Automation+Developer;Full+Stack+Developer;Building+Digital+Products+with+AI"/>
 
 <br>
 
