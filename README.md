@@ -476,16 +476,6 @@ Every star motivates me to keep building 🚀
 
 ---
 
-<div align="center">
-
-## 👋 Thanks For Visiting My Profile
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=120&section=footer"/>
-
-</div>
-
----
-
 ## 🌐 Portfolio
 
 🚀 Personal Portfolio:
@@ -498,3 +488,15 @@ Download my CV from my portfolio website.
 
 - GitHub: https://github.com/ilhamfachrudin-24
 - Portfolio: https://ilhamfachrudin-24.github.io
+
+---
+
+<div align="center">
+
+## 👋 Thanks For Visiting My Profile
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=120&section=footer"/>
+
+</div>
+
+---
