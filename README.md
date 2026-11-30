@@ -485,3 +485,16 @@ Every star motivates me to keep building 🚀
 </div>
 
 ---
+
+## 🌐 Portfolio
+
+🚀 Personal Portfolio:
+https://ilhamfachrudin-24.github.io
+
+📄 Resume:
+Download my CV from my portfolio website.
+
+## 📩 Let's Connect
+
+- GitHub: https://github.com/ilhamfachrudin-24
+- Portfolio: https://ilhamfachrudin-24.github.io
