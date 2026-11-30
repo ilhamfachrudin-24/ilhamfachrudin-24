@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/github-banner.PNG" alt="Ilham Fachrudin Banner" width="100%">
+  <img src="./assets/BB7B0910-6F06-4A10-95F5-10F31B36A12A.png" alt="Ilham Fachrudin Banner" width="100%">
 </p>
 
 <br>
