@@ -295,16 +295,6 @@ https://github.com/ilhamfachrudin-24/BlockSeries
 
 </div>
 
----
-
-# 🔥 GitHub Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ilhamfachrudin-24&theme=tokyonight&hide_border=true"/>
-
-</div>
-
 ⸻
 
 🔥 Contribution Streak
