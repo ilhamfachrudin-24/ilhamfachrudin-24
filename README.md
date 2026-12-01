@@ -383,6 +383,9 @@ Download CV:
 
 ---
 
+</a>
+<a href="https://wa.me/+6285733309949">
+<img src="https://img.shields.io/badge/WhatsApp-Contact-green?style=for-the badge&logo=whatsapp"/>
 <div align="center">
 <a href="https://github.com/ilhamfachrudin-24">
 <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
@@ -390,6 +393,10 @@ Download CV:
 <a href="mailto:novi240397@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
 </a>
+
+📱 WhatsApp:
+
+https://wa.me/+6285733309949
 
 📩 Email:
 
