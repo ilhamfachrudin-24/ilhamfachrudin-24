@@ -289,8 +289,6 @@ https://github.com/ilhamfachrudin-24/BlockSeries
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ilhamfachrudin-24&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%"/>
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamfachrudin-24&layout=compact&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
 
 </div>
