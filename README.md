@@ -285,9 +285,24 @@ https://github.com/ilhamfachrudin-24/BlockSeries
 
 📊 GitHub Analytics
 
+# 📊 GitHub Analytics
+
 <div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ilhamfachrudin-24&show_icons=true&theme=tokyonight&hide_border=true">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamfachrudin-24&layout=compact&theme=tokyonight&hide_border=true">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ilhamfachrudin-24&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamfachrudin-24&layout=compact&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
+
+</div>
+
+---
+
+# 🔥 GitHub Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=ilhamfachrudin-24&theme=tokyonight&hide_border=true"/>
+
 </div>
 
 ⸻
