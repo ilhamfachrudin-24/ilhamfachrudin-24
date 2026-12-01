@@ -373,6 +373,16 @@ Digital Products
 
 🌎 Connect With Me
 
+---
+
+# 📄 Resume
+
+Download CV:
+
+[📥 Download CV - Ilham Fachrudin](./assets/Ilham-Fachrudin-CV-ATS.pdf)
+
+---
+
 <div align="center">
 <a href="https://github.com/ilhamfachrudin-24">
 <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
