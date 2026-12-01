@@ -67,12 +67,6 @@ Focus Areas
 
 ⸻
 
-
-
-
-
-⸻
-
 🧠 AI & Creative Intelligence
 
 <div align="center">
@@ -177,12 +171,6 @@ Focus Areas
 
 ⸻
 
-
-
-
-
-⸻
-
 <div align="center">
 
 🚀 Featured Projects
@@ -283,17 +271,14 @@ https://github.com/ilhamfachrudin-24/BlockSeries
 
 ⸻
 
-
-
-
-
-⸻
-
 📊 GitHub Analytics
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ilhamfachrudin-24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=8A2BE2&text_color=FFFFFF&count_private=true" width="48%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamfachrudin-24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" width="48%">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ilhamfachrudin-24&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamfachrudin-24&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </div>
 
 ⸻
@@ -411,5 +396,3 @@ Artificial Intelligence, Blockchain, and Creativity.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=120&section=footer">
 </div>
-
-⸻
