@@ -6,15 +6,14 @@
 
 👋 Hi, I’m Ilham Fachrudin
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=AI+Content+Creator;Professional+Copywriter;AI+Automation+Builder;Web3+Builder;AI+Product+Creator;Building+Digital+Products+with+AI"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=AI+Content+Creator;Professional+Copywriter;AI+Automation+Builder;Web3+Builder;AI+Digital+Product+Creator;Building+With+Artificial+Intelligence">
 <br>
 
 🚀 Creating AI-Powered Products, Content Systems & Web3 Solutions
 
 <br>
-<img src="https://komarev.com/ghpvc/?username=ilhamfachrudin-24&label=Profile%20Views&color=00F7FF&style=for-the-badge">
-<img src="https://img.shields.io/github/followers/ilhamfachrudin-24?style=for-the-badge&logo=github">
-<img src="https://img.shields.io/github/stars/ilhamfachrudin-24?style=for-the-badge&logo=github">
+<img src="https://komarev.com/ghpvc/?username=ilhamfachrudin-24&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge">
+<img src="https://img.shields.io/github/followers/ilhamfachrudin-24?style=for-the-badge&logo=github&color=8A2BE2">
 </div>
 
 ⸻
@@ -31,9 +30,9 @@
 + 🌐 Web3 Builder
 + 💻 AI-Powered Developer
 
-I create AI-powered content, build automation workflows, develop Web3 solutions, and design digital products using modern AI technologies.
+I create AI-powered content, automation workflows, Web3 solutions, and digital products by combining creativity with modern technology.
 
-My focus:
+Focus Areas
 
 * 🤖 Artificial Intelligence
 * 🎬 AI Video Creation
@@ -68,23 +67,25 @@ My focus:
 
 ⸻
 
+
+
+
+
+⸻
+
 🧠 AI & Creative Intelligence
 
 <div align="center">
-<img src="https://img.shields.io/badge/ChatGPT-00A67E?style=for-the-badge&logo=openai&logoColor=white">
-<img src="https://img.shields.io/badge/Claude-111111?style=for-the-badge&logo=anthropic&logoColor=white">
+<img src="https://img.shields.io/badge/ChatGPT-00F7FF?style=for-the-badge&logo=openai&logoColor=white">
+<img src="https://img.shields.io/badge/Claude-8A2BE2?style=for-the-badge&logo=anthropic&logoColor=white">
 <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white">
 <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white">
 <br>
-<img src="https://img.shields.io/badge/Google%20Flow-AI%20Video-blueviolet?style=for-the-badge">
-<img src="https://img.shields.io/badge/Veo-AI%20Generation-purple?style=for-the-badge">
-<img src="https://img.shields.io/badge/Kling%20AI-Video-orange?style=for-the-badge">
-<img src="https://img.shields.io/badge/Leonardo%20AI-Creative-red?style=for-the-badge">
+<img src="https://img.shields.io/badge/Google%20Flow-AI%20Video-00F7FF?style=for-the-badge">
+<img src="https://img.shields.io/badge/Veo-AI%20Generation-8A2BE2?style=for-the-badge">
+<img src="https://img.shields.io/badge/Kling%20AI-Video%20AI-FF8C00?style=for-the-badge">
+<img src="https://img.shields.io/badge/Leonardo%20AI-Creative%20AI-E91E63?style=for-the-badge">
 </div>
-
-
-
-
 
 ⸻
 
@@ -96,9 +97,9 @@ My focus:
 <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white">
 <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white">
 <br>
-<img src="https://img.shields.io/badge/DeFi-Web3-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/DApps-Development-green?style=for-the-badge">
-<img src="https://img.shields.io/badge/Smart%20Contract-Blockchain-orange?style=for-the-badge">
+<img src="https://img.shields.io/badge/DeFi-Web3-00A67E?style=for-the-badge">
+<img src="https://img.shields.io/badge/DApps-Development-8A2BE2?style=for-the-badge">
+<img src="https://img.shields.io/badge/Smart%20Contract-Blockchain-00F7FF?style=for-the-badge">
 </div>
 
 ⸻
@@ -176,6 +177,12 @@ My focus:
 
 ⸻
 
+
+
+
+
+⸻
+
 <div align="center">
 
 🚀 Featured Projects
@@ -192,7 +199,7 @@ My focus:
 
 AI Creator Automation Platform
 
-AI-powered automation system for creating, managing, and scaling video content workflows.
+AI-powered content automation system designed to help creators generate, manage, and scale video workflows using artificial intelligence.
 
 Focus:
 
@@ -201,13 +208,13 @@ Focus:
 * ✍️ Prompt Engineering
 * 🚀 Creator Workflow
 
+🔗 Repository:
+
+https://github.com/ilhamfachrudin-24
+
 🌐 Live Demo:
 
 https://ilhamfachrudin-24.github.io/ai-video-engine/
-
-💻 Repository:
-
-https://github.com/ilhamfachrudin-24
 
 ⸻
 
@@ -219,7 +226,7 @@ https://github.com/ilhamfachrudin-24
 
 AI Crypto Market Intelligence Platform
 
-AI-powered crypto intelligence platform combining artificial intelligence, Web3 analytics, and automation concepts.
+AI-powered crypto intelligence system combining artificial intelligence, Web3 analytics, and automation workflows.
 
 Focus:
 
@@ -228,38 +235,30 @@ Focus:
 * 📊 Crypto Intelligence
 * 💻 Dashboard Development
 
+🔗 Repository:
+
+https://github.com/ilhamfachrudin-24/TITAN-AI-Trading-Bot
+
 🌐 Live Demo:
 
 https://ilhamfachrudin-24.github.io/TITAN-AI-Trading-Bot/
 
-💻 Repository:
-
-https://github.com/ilhamfachrudin-24/TITAN-AI-Trading-Bot
-
-
-
-
-
 ⸻
-
-<div align="center">
-<img src="./assets/blunder-radar.gif" width="500">
-</div>
 
 📊 Blunder Radar AI
 
 Solana Intelligence Platform
 
-AI-powered Web3 analysis platform exploring blockchain data, token insights, and crypto intelligence.
+AI-powered Web3 analysis platform exploring blockchain data, token research, and crypto intelligence.
 
 Focus:
 
-* 🌐 Solana
+* 🌐 Solana Ecosystem
 * 🤖 AI Analysis
 * ⛓ Blockchain Data
-* 📊 Crypto Intelligence
+* 📊 Token Intelligence
 
-💻 Repository:
+🔗 Repository:
 
 https://github.com/ilhamfachrudin-24/blunder-radar-ai
 
@@ -269,44 +268,65 @@ https://github.com/ilhamfachrudin-24/blunder-radar-ai
 
 Web3 Infrastructure Project
 
-Exploring blockchain technology, decentralized applications, and Web3 innovation.
+Exploring blockchain technology, decentralized applications, and smart contract development.
 
 Focus:
 
-* Blockchain
-* Smart Contract
-* DApp Development
+* ⛓ Blockchain
+* 🔐 Smart Contract
+* 🌐 DApp Development
+* 🚀 Web3 Innovation
 
-💻 Repository:
+🔗 Repository:
 
 https://github.com/ilhamfachrudin-24/BlockSeries
 
 ⸻
 
+
+
+
+
+⸻
+
 📊 GitHub Analytics
 
-# 📊 GitHub Analytics
-
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamfachrudin-24&layout=compact&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
-
+<img src="https://github-readme-stats.vercel.app/api?username=ilhamfachrudin-24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=8A2BE2&text_color=FFFFFF&count_private=true" width="48%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamfachrudin-24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" width="48%">
 </div>
 
 ⸻
 
-🔥 Contribution Streak
+🚀 Developer Activity
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=ilhamfachrudin-24&theme=tokyonight&hide_border=true">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ilhamfachrudin-24&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F7FF&line=8A2BE2&point=FFFFFF">
 </div>
 
 ⸻
 
-🐍 Contribution Snake
+🏆 Achievements
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/ilhamfachrudin-24/ilhamfachrudin-24/output/github-contribution-grid-snake.svg">
+<img src="https://img.shields.io/badge/AI%20Builder-00F7FF?style=for-the-badge&logo=openai&logoColor=white">
+<img src="https://img.shields.io/badge/Web3%20Builder-8A2BE2?style=for-the-badge&logo=ethereum&logoColor=white">
+<img src="https://img.shields.io/badge/Automation%20Developer-00A67E?style=for-the-badge&logo=robot&logoColor=white">
+
+🚀 Building AI-Powered Digital Products
+
+<br>
+
+🌐 Developing Web3 Solutions
+
+<br>
+
+✍️ Creating Digital Content Systems
+
+<br>
+
+⚡ Designing Automation Workflows
+
 </div>
 
 ⸻
@@ -314,11 +334,8 @@ https://github.com/ilhamfachrudin-24/BlockSeries
 📄 Resume
 
 <div align="center">
-
-Download my ATS-friendly CV:
-
 <a href="./assets/Ilham-Fachrudin-CV-ATS.pdf">
-<img src="https://img.shields.io/badge/Download-CV-blue?style=for-the-badge&logo=adobeacrobatreader">
+<img src="https://img.shields.io/badge/DOWNLOAD-CV%20ATS-00F7FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white">
 </a>
 </div>
 
@@ -334,16 +351,20 @@ Download my ATS-friendly CV:
 <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail">
 </a>
 <a href="https://wa.me/6285733309949">
-<img src="https://img.shields.io/badge/WhatsApp-Contact-green?style=for-the-badge&logo=whatsapp">
+<img src="https://img.shields.io/badge/WhatsApp-Contact-00A67E?style=for-the-badge&logo=whatsapp">
 </a>
 
 📩 Email:
 
 novi240397@gmail.com
 
+<br>
+
 📱 WhatsApp:
 
 +62 857-3330-9949
+
+<br>
 
 🌐 Portfolio:
 
@@ -386,8 +407,9 @@ Artificial Intelligence, Blockchain, and Creativity.
 
 <div align="center">
 
-⭐ If you like my projects, consider giving them a star.
+⭐ If my projects are useful, consider giving them a star.
 
-<br>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=120&section=footer">
 </div>
+
+⸻
