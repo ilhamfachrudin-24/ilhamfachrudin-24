@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://githubusercontent.com" width="100%" alt="Ilham Aquarium Animation" />
+  <img src="https://githubusercontent.com" width="100%" alt="Ilham Fachrudin Cyber Aquarium" />
 </p>
 
 <br>
