@@ -1,6 +1,11 @@
 <p align="center">
 <img src="./assets/BB7B0910-6F06-4A10-95F5-10F31B36A12A.png" width="100%" alt="Ilham Fachrudin Banner">
 </p>
+
+<p align="center">
+<img src="./assets/aquarium.svg" width="100%" alt="Ilham Fachrudin Aquarium">
+</p>
+
 <br>
 <div align="center">
 
