@@ -1,0 +1,40 @@
+name: Generate Fish Tank Aquarium
+
+on:
+  # Berjalan otomatis setiap 12 jam
+  schedule:
+    - cron: "0 */12 * * *"
+  # Bisa dijalankan manual kapan saja lewat tab Actions
+  workflow_dispatch:
+  # Berjalan otomatis saat ada perubahan di branch main
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate Fish Tank SVG
+        uses: hadoyyo/GitHub-Fish-Tank@main
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          username: ilhamfachrudin-24
+          theme: dark
+          output_path: assets/fish-tank.svg
+
+      - name: Commit & Push Fish Tank SVG
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add assets/fish-tank.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update fish tank aquarium [skip ci]"
+            git push
+          fi
