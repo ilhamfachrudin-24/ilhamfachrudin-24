@@ -1,8 +1,6 @@
-name: Build Cyber Aquarium SVG
+name: Build Animated Aquarium GIF
 
 on:
-  schedule:
-    - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -14,149 +12,73 @@ permissions:
   contents: write
 
 jobs:
-  build-aquarium:
+  build-gif:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate Custom Cyber Aquarium SVG
+      - name: Install Pillow
+        run: pip install pillow
+
+      - name: Generate Aquarium GIF
         run: |
-          mkdir -p assets
-          cat << 'EOF' > assets/aquarium.svg
-          <svg width="900" height="280" viewBox="0 0 900 280" xmlns="http://w3.org">
-            <defs>
-              <linearGradient id="oceanBg" x1="0%" y1="0%" x2="0%" y2="100%">
-                <stop offset="0%" stop-color="#042f4b" />
-                <stop offset="55%" stop-color="#09192f" />
-                <stop offset="100%" stop-color="#0d1117" />
-              </linearGradient>
+          python3 -c '
+          import os, math
+          from PIL import Image, ImageDraw
 
-              <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
-                <feGaussianBlur stdDeviation="2.5" result="blur" />
-                <feMerge>
-                  <feMergeNode in="blur" />
-                  <feMergeNode in="SourceGraphic" />
-                </feMerge>
-              </filter>
-            </defs>
+          os.makedirs("assets", exist_ok=True)
+          W, H = 800, 220
+          frames = []
+          total_frames = 60
 
-            <!-- Bingkai & Air Akuarium -->
-            <rect width="900" height="280" rx="16" fill="url(#oceanBg)" stroke="#00F7FF" stroke-width="1.5" stroke-opacity="0.4" />
+          for f in range(total_frames):
+              t = f / total_frames
+              img = Image.new("RGB", (W, H), "#09192f")
+              draw = ImageDraw.Draw(img)
 
-            <!-- Dasar Laut -->
-            <path d="M0 245 Q 220 230 450 245 T 900 240 L 900 280 L 0 280 Z" fill="#111827" />
-            <path d="M0 255 Q 300 245 600 258 T 900 250 L 900 280 L 0 280 Z" fill="#1e1b4b" opacity="0.85" />
+              # Gradasi air laut dalam
+              for y in range(H):
+                  r = int(4 + (13 - 4) * (y / H))
+                  g = int(47 + (17 - 47) * (y / H))
+                  b = int(75 + (23 - 75) * (y / H))
+                  draw.line([(0, y), (W, y)], fill=(r, g, b))
 
-            <!-- Rumput Laut Neon -->
-            <g filter="url(#neonGlow)">
-              <path d="M75 260 Q 65 215 80 180 Q 90 145 75 115" stroke="#00F7FF" stroke-width="4.5" fill="none" stroke-linecap="round" opacity="0.7">
-                <animateTransform attributeName="transform" type="skewX" values="-4;4;-4" dur="4s" repeatCount="indefinite" />
-              </path>
-              <path d="M98 260 Q 108 225 94 195 Q 84 165 98 140" stroke="#8A2BE2" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.8">
-                <animateTransform attributeName="transform" type="skewX" values="4;-4;4" dur="3.5s" repeatCount="indefinite" />
-              </path>
-              <path d="M815 260 Q 805 215 820 180 Q 830 145 815 115" stroke="#00F7FF" stroke-width="4.5" fill="none" stroke-linecap="round" opacity="0.7">
-                <animateTransform attributeName="transform" type="skewX" values="-4;4;-4" dur="4.2s" repeatCount="indefinite" />
-              </path>
-              <path d="M838 260 Q 848 225 835 195 Q 825 165 838 140" stroke="#8A2BE2" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.8">
-                <animateTransform attributeName="transform" type="skewX" values="4;-4;4" dur="3.8s" repeatCount="indefinite" />
-              </path>
-            </g>
+              # Pasir dasar laut
+              draw.rectangle([0, 195, W, H], fill="#1e1b4b")
 
-            <!-- Gelembung Udara Naik -->
-            <g fill="#00F7FF" stroke="#00F7FF" stroke-width="1.5">
-              <circle cx="85" cy="260" r="5" fill-opacity="0.25">
-                <animate attributeName="cy" from="260" to="-20" dur="4s" repeatCount="indefinite" />
-                <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4s" repeatCount="indefinite" />
-              </circle>
-              <circle cx="110" cy="260" r="3.5" fill-opacity="0.35">
-                <animate attributeName="cy" from="260" to="-20" dur="5.2s" begin="1s" repeatCount="indefinite" />
-                <animate attributeName="opacity" values="0;0.9;0.9;0" dur="5.2s" begin="1s" repeatCount="indefinite" />
-              </circle>
-              <circle cx="270" cy="260" r="4.5" fill-opacity="0.25">
-                <animate attributeName="cy" from="260" to="-20" dur="4.8s" begin="2s" repeatCount="indefinite" />
-                <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4.8s" begin="2s" repeatCount="indefinite" />
-              </circle>
-              <circle cx="450" cy="260" r="6" fill-opacity="0.2">
-                <animate attributeName="cy" from="260" to="-20" dur="6s" begin="0.5s" repeatCount="indefinite" />
-                <animate attributeName="opacity" values="0;0.9;0.9;0" dur="6s" begin="0.5s" repeatCount="indefinite" />
-              </circle>
-              <circle cx="640" cy="260" r="4" fill-opacity="0.3">
-                <animate attributeName="cy" from="260" to="-20" dur="4.5s" begin="2.8s" repeatCount="indefinite" />
-                <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4.5s" begin="2.8s" repeatCount="indefinite" />
-              </circle>
-              <circle cx="825" cy="260" r="5.5" fill-opacity="0.25">
-                <animate attributeName="cy" from="260" to="-20" dur="4.2s" begin="1.5s" repeatCount="indefinite" />
-                <animate attributeName="opacity" values="0;0.9;0.9;0" dur="4.2s" begin="1.5s" repeatCount="indefinite" />
-              </circle>
-            </g>
+              # Gelembung udara naik
+              bubbles = [(100, 0.0, 4), (250, 0.3, 3), (420, 0.6, 5), (600, 0.2, 4), (720, 0.8, 3)]
+              for bx, offset, br in bubbles:
+                  prog = (t + offset) % 1.0
+                  by = int(195 - prog * 210)
+                  draw.ellipse([bx - br, by - br, bx + br, by + br], outline="#00F7FF", width=1)
 
-            <!-- Ubur-ubur AI (Ungu Neon) -->
-            <g filter="url(#neonGlow)">
-              <path d="M0 22 C 0 0, 38 0, 38 22 Z" fill="#8A2BE2" opacity="0.85" />
-              <path d="M7 22 Q 2 38 8 52" stroke="#00F7FF" stroke-width="1.5" fill="none" />
-              <path d="M19 22 Q 24 40 18 56" stroke="#8A2BE2" stroke-width="1.5" fill="none" />
-              <path d="M31 22 Q 26 38 32 52" stroke="#00F7FF" stroke-width="1.5" fill="none" />
-              <animateTransform attributeName="transform" type="translate" values="760,45; 760,85; 760,45" dur="5s" repeatCount="indefinite" />
-            </g>
+              # Ikan 1: Cyan Neon (ke kanan)
+              fx1 = int(-60 + t * (W + 120))
+              fy1 = int(55 + math.sin(t * 4 * math.pi) * 8)
+              draw.ellipse([fx1, fy1, fx1 + 42, fy1 + 20], fill="#00F7FF")
+              draw.polygon([(fx1, fy1 + 10), (fx1 - 14, fy1 + 2), (fx1 - 14, fy1 + 18)], fill="#8A2BE2")
+              draw.ellipse([fx1 + 30, fy1 + 6, fx1 + 34, fy1 + 10], fill="#0d1117")
 
-            <!-- Ikan 1: Cyan Neon (Berenang ke Kanan) -->
-            <g filter="url(#neonGlow)">
-              <ellipse cx="28" cy="15" rx="24" ry="12" fill="#00F7FF" />
-              <polygon points="6,15 -10,4 -6,15 -10,26" fill="#8A2BE2" />
-              <polygon points="26,3 18,-4 15,4" fill="#00F7FF" />
-              <circle cx="40" cy="12" r="2.8" fill="#0d1117" />
-              <circle cx="41" cy="11" r="1" fill="#ffffff" />
-              <animateTransform attributeName="transform" type="translate" values="-80,65; 450,50; 980,70" dur="14s" repeatCount="indefinite" />
-            </g>
+              # Ikan 2: Ungu Neon (ke kiri)
+              fx2 = int(W + 60 - t * (W + 120))
+              fy2 = int(135 + math.cos(t * 4 * math.pi) * 8)
+              draw.ellipse([fx2, fy2, fx2 + 38, fy2 + 18], fill="#8A2BE2")
+              draw.polygon([(fx2 + 38, fy2 + 9), (fx2 + 52, fy2 + 1), (fx2 + 52, fy2 + 17)], fill="#00F7FF")
+              draw.ellipse([fx2 + 6, fy2 + 5, fx2 + 10, fy2 + 9], fill="#ffffff")
 
-            <!-- Ikan 2: Ungu Neon (Berenang ke Kiri) -->
-            <g filter="url(#neonGlow)">
-              <g transform="scale(-1, 1)">
-                <ellipse cx="26" cy="14" rx="22" ry="11" fill="#8A2BE2" />
-                <polygon points="6,14 -9,4 -5,14 -9,24" fill="#00F7FF" />
-                <circle cx="37" cy="11" r="2.5" fill="#ffffff" />
-                <circle cx="38" cy="11" r="1.2" fill="#0d1117" />
-              </g>
-              <animateTransform attributeName="transform" type="translate" values="980,130; 450,145; -80,125" dur="18s" repeatCount="indefinite" />
-            </g>
+              # Bingkai neon
+              draw.rounded_rectangle([1, 1, W - 2, H - 2], radius=14, outline="#00F7FF", width=2)
+              frames.append(img)
 
-            <!-- Ikan 3: Emas Solana/Crypto (Berenang ke Kanan) -->
-            <g>
-              <ellipse cx="22" cy="12" rx="18" ry="9" fill="#f59e0b" />
-              <polygon points="5,12 -7,4 -4,12 -7,20" fill="#ea580c" />
-              <circle cx="31" cy="10" r="2" fill="#ffffff" />
-              <circle cx="32" cy="10" r="1" fill="#000000" />
-              <animateTransform attributeName="transform" type="translate" values="-80,195; 450,180; 980,200" dur="21s" repeatCount="indefinite" />
-            </g>
+          frames[0].save("assets/aquarium.gif", save_all=True, append_images=frames[1:], duration=60, loop=0)
+          '
 
-            <!-- Ikan 4: Ikan Kecil Lincah (Berenang Cepat ke Kiri) -->
-            <g>
-              <g transform="scale(-1, 1)">
-                <ellipse cx="15" cy="8" rx="12" ry="6" fill="#38bdf8" />
-                <polygon points="4,8 -4,3 -2,8 -4,13" fill="#0284c7" />
-                <circle cx="21" cy="7" r="1.5" fill="#0d1117" />
-              </g>
-              <animateTransform attributeName="transform" type="translate" values="980,85; 450,95; -80,85" dur="11s" repeatCount="indefinite" />
-            </g>
-
-            <!-- Teks Profil Ilham Fachrudin -->
-            <text x="450" y="132" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle" letter-spacing="1" filter="url(#neonGlow)">
-              👋 Hi, I'm Ilham Fachrudin
-            </text>
-            <text x="450" y="162" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#00F7FF" text-anchor="middle" letter-spacing="2.5">
-              AI CREATOR • AUTOMATION BUILDER • WEB3 DEVELOPER
-            </text>
-          </svg>
-          EOF
-
-      - name: Commit and Push Aquarium SVG
+      - name: Push GIF
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add assets/aquarium.svg
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: generate custom cyber aquarium SVG [skip ci]"
-            git push
-          fi
+          git add assets/aquarium.gif
+          git commit -m "chore: generate animated aquarium gif" || exit 0
+          git push
