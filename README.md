@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/aquarium.svg" width="100%" alt="Ilham Fachrudin Cyber Aquarium" />
+  <img src="./assets/aquarium.gif" width="100%" alt="Ilham Fachrudin Cyber Aquarium" />
 </p>
 
 <br>
