@@ -28,7 +28,7 @@ Open to remote roles, freelance projects and trial assignments in AI and crypto.
 
 ## Short videos
 
-I run **Home IDE**, my own channel, with 1.3K followers and 12.6K likes on TikTok (December 2026). I write the videos, make them with AI tools and edit them myself.
+I run **Home IDE**, my own channel, with 1.3K followers and 12.6K likes on TikTok (December 2026). The ideas are mine, and AI tools help me with the scripts, pictures and voices. [See how I made one](https://github.com/ilhamfachrudin-24/home-ide/blob/main/videos/eiffel-tower.md).
 
 <table>
   <tr>
@@ -107,7 +107,7 @@ I rewrote it to check control first. The same example token went from **85, "low
 
 | For | Tools |
 | --- | --- |
-| **AI video** | Kling AI, HeyGen, Higgsfield, Google Flow, Veo, Leonardo AI |
+| **AI video** | Kling AI, HeyGen, Higgsfield, Canva AI, ElevenLabs, Google Flow, Veo, Leonardo AI |
 | **Editing** | CapCut, Alight Motion |
 | **Research and writing** | ChatGPT, Claude, Gemini, Grok, DeepSeek, Meta AI |
 | **Web** | HTML, CSS, JavaScript, GitHub, Cloudflare Pages, AI coding tools |
