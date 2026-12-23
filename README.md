@@ -59,7 +59,7 @@ Open to remote roles, freelance projects and trial assignments in AI and crypto.
   </tr>
 </table>
 
-Also here: [Blast Wallet](https://github.com/ilhamfachrudin-24/Blast-Wallet), an interface prototype of a wallet that asks questions before you sign.
+Also here: [Blast Wallet](https://ilhamfachrudin-24.github.io/Blast-Wallet/), an interface prototype of a wallet that asks questions before you sign ([code](https://github.com/ilhamfachrudin-24/Blast-Wallet)).
 
 For writing and video concepts, [see ten sample projects](https://ilhamfachrudin.pages.dev/simple#work). They use invented brands and briefs I set myself.
 
