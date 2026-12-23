@@ -358,7 +358,7 @@ novi240397@gmail.com
 
 🌐 Portfolio:
 
-https://ilhamfachrudin-24.github.io
+https://ilhamfachrudin.pages.dev
 
 </div>
 
