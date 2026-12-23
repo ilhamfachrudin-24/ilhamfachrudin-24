@@ -26,6 +26,29 @@ Open to remote roles, freelance projects and trial assignments in AI and crypto.
 - **Write copy.** Landing pages, product text and social captions.
 - **Prototype ideas.** Working web pages built with AI coding tools and connected to public data.
 
+## Short videos
+
+I run **Home IDE**, my own channel, with 1.3K followers and 12.6K likes on TikTok (December 2026). I write the videos, make them with AI tools and edit them myself.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/shorts/_3SejVBgTCk"><img src="assets/money.webp" alt="A frame of the video The money machine" /></a>
+      <p><a href="https://www.youtube.com/shorts/_3SejVBgTCk"><b>The money machine</b></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/shorts/88zVROp8q9I"><img src="assets/eiffel.webp" alt="A frame of the video The con man who sold the Eiffel Tower" /></a>
+      <p><a href="https://www.youtube.com/shorts/88zVROp8q9I"><b>The con man who sold the Eiffel Tower</b></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.youtube.com/shorts/G7pGH3GBaYM"><img src="assets/grape.webp" alt="A frame of the video Grape farm" /></a>
+      <p><a href="https://www.youtube.com/shorts/G7pGH3GBaYM"><b>Grape farm</b></a></p>
+    </td>
+  </tr>
+</table>
+
+More on [TikTok](https://www.tiktok.com/@home_ide112), [YouTube](https://www.youtube.com/@Home_IDE) and [Instagram](https://www.instagram.com/home_ide112/).
+
 ## Projects
 
 <table>
@@ -84,8 +107,9 @@ I rewrote it to check control first. The same example token went from **85, "low
 
 | For | Tools |
 | --- | --- |
-| **AI video** | Google Flow, Veo, Kling AI, Leonardo AI |
-| **Research and writing** | Claude, ChatGPT, Gemini, Grok |
+| **AI video** | Kling AI, HeyGen, Higgsfield, Google Flow, Veo, Leonardo AI |
+| **Editing** | CapCut, Alight Motion |
+| **Research and writing** | ChatGPT, Claude, Gemini, Grok, DeepSeek, Meta AI |
 | **Web** | HTML, CSS, JavaScript, GitHub, Cloudflare Pages, AI coding tools |
 | **Crypto data** | DexScreener, RugCheck |
 
