@@ -24,7 +24,7 @@ Open to remote roles, freelance projects and trial assignments in AI and crypto.
 - **Explain crypto clearly.** Articles, threads and scripts on tokens, wallets and on-chain risk, for people who don't trade.
 - **Produce short AI video.** Hooks, scripts, shot prompts and edits for TikTok, Reels and Shorts.
 - **Write copy.** Landing pages, product text and social captions.
-- **Prototype ideas.** Working web pages built with AI coding tools and connected to public data.
+- **Build working products.** From an idea to a live web app with accounts and payments, using AI coding tools. [Takarir](https://takarir.pages.dev) is one.
 
 ## Short videos
 
@@ -49,40 +49,56 @@ I run **Home IDE**, my own channel, with 1.3K followers and 12.6K likes on TikTo
 
 More on [TikTok](https://www.tiktok.com/@home_ide112), [YouTube](https://www.youtube.com/@Home_IDE) and [Instagram](https://www.instagram.com/home_ide112/).
 
-## Projects
+## Products and projects
+
+Every one of these is live, so you can open it and try it. The code is private; I am happy to walk you through it in an interview.
+
+### [Takarir](https://takarir.pages.dev)
+
+<a href="https://takarir.pages.dev"><img src="assets/takarir.webp" width="100%" alt="The story maker of Takarir: an idea in one line, six styles to choose from, and a preview of the video with captions" /></a>
+
+**My own product, on sale since December 2026.** Write one line, and it makes a story video: script, pictures, voice and captions. It also captions your own videos inside the browser, without uploading them, in 21 languages.
+
+- Sign in with Google, a credit balance, and payments through Gumroad
+- Script, pictures and voice made with AI models on Cloudflare
+- Speech recognition, editing and MP4 export that run on the visitor's own computer
+
+**[Open Takarir](https://takarir.pages.dev)** &nbsp;&nbsp; **[Try the caption editor with a sample](https://takarir.pages.dev/app?sample)**
+
+### More to try
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://ilhamfachrudin-24.github.io/blunder-radar-ai/"><img src="assets/blunder.webp" alt="Blunder Radar, with a chart of the five scores of a token" /></a>
+      <a href="https://blunder-radar.pages.dev"><img src="assets/blunder.webp" alt="Blunder Radar, with a chart of the five scores of a token" /></a>
       <h3>Blunder Radar</h3>
       <p>Check who controls a Solana token before you buy it. Five scores, each explained in plain words.</p>
-      <p><a href="https://ilhamfachrudin-24.github.io/blunder-radar-ai/">Try it</a> &nbsp; <a href="https://github.com/ilhamfachrudin-24/blunder-radar-ai">Code</a></p>
+      <p><a href="https://blunder-radar.pages.dev">Open it</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ilhamfachrudin-24.github.io/ai-video-engine/"><img src="assets/video.webp" alt="AI Video Engine, with its prompt builder" /></a>
+      <a href="https://ai-video-engine.pages.dev"><img src="assets/video.webp" alt="AI Video Engine, with its prompt builder" /></a>
       <h3>AI Video Engine</h3>
       <p>Plan a short AI video, from the first hook to the last shot, and build its shot prompts on the page.</p>
-      <p><a href="https://ilhamfachrudin-24.github.io/ai-video-engine/">Try it</a> &nbsp; <a href="https://github.com/ilhamfachrudin-24/ai-video-engine">Code</a></p>
+      <p><a href="https://ai-video-engine.pages.dev">Open it</a></p>
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <a href="https://ilhamfachrudin-24.github.io/crypto-hunter/"><img src="assets/hunter.webp" alt="Crypto Hunter, with a scored airdrop campaign" /></a>
+    <td width="50%" valign="top">
+      <a href="https://crypto-hunter-app.pages.dev"><img src="assets/hunter.webp" alt="Crypto Hunter, with a scored airdrop campaign" /></a>
       <h3>Crypto Hunter</h3>
       <p>Score an airdrop on funding, backers, developers and risk, then track every task that is left.</p>
-      <p><a href="https://ilhamfachrudin-24.github.io/crypto-hunter/">Try it</a> &nbsp; <a href="https://github.com/ilhamfachrudin-24/crypto-hunter">Code</a></p>
+      <p><a href="https://crypto-hunter-app.pages.dev">Open it</a></p>
     </td>
-    <td valign="top">
-      <a href="https://ilhamfachrudin-24.github.io/TITAN-AI-Trading-Bot/"><img src="assets/titan.webp" alt="TITAN, with the votes of six AI models" /></a>
+    <td width="50%" valign="top">
+      <a href="https://titan-votes.pages.dev"><img src="assets/titan.webp" alt="TITAN, with the votes of six AI models" /></a>
       <h3>TITAN</h3>
       <p>Six AI models vote on a trade and a risk check has the last word. A prototype, not financial advice.</p>
-      <p><a href="https://ilhamfachrudin-24.github.io/TITAN-AI-Trading-Bot/">Try it</a> &nbsp; <a href="https://github.com/ilhamfachrudin-24/TITAN-AI-Trading-Bot">Code</a></p>
+      <p><a href="https://titan-votes.pages.dev">Open it</a></p>
     </td>
   </tr>
 </table>
 
-Also here: [Blast Wallet](https://ilhamfachrudin-24.github.io/Blast-Wallet/), an interface prototype of a wallet that asks questions before you sign ([code](https://github.com/ilhamfachrudin-24/Blast-Wallet)).
+Also here: [Blast Wallet](https://blast-wallet.pages.dev), an interface prototype of a wallet that asks questions before you sign.
 
 For writing and video concepts, [see ten sample projects](https://ilhamfachrudin.pages.dev/simple#work). They use invented brands and briefs I set myself.
 
