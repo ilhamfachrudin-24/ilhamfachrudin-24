@@ -111,7 +111,7 @@ I rewrote it to check control first. The same example token went from **85, "low
 | **Editing** | CapCut, Alight Motion |
 | **Research and writing** | ChatGPT, Claude, Gemini, Grok, DeepSeek, Meta AI |
 | **Web** | HTML, CSS, JavaScript, GitHub, Cloudflare Pages, AI coding tools |
-| **Crypto data** | DexScreener, RugCheck |
+| **Crypto data** | DexScreener, RugCheck, CoinGecko, CoinGlass, CoinMarketCap, Birdeye |
 
 ## Contact
 
