@@ -70,9 +70,9 @@ Every one of these is live, so you can open it and try it. The code is private; 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://blunder-radar.pages.dev"><img src="assets/blunder.webp" alt="Blunder Radar, with a chart of the five scores of a token" /></a>
+      <a href="https://blunder-radar.pages.dev"><img src="assets/blunder.webp" alt="Blunder Radar, showing a token scan as a coin in a glass tank" /></a>
       <h3>Blunder Radar</h3>
-      <p>Check who controls a Solana token before you buy it. Five scores, each explained in plain words.</p>
+      <p>Check a token on six networks before you buy it. Six checks shown as a 3D scene, accounts with Google sign-in, and an engine that looks for healthy tokens every minute.</p>
       <p><a href="https://blunder-radar.pages.dev">Open it</a></p>
     </td>
     <td width="50%" valign="top">
