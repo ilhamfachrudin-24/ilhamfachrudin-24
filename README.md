@@ -98,7 +98,7 @@ Every one of these is live, so you can open it and try it. The code is private; 
   </tr>
 </table>
 
-Also here: [Blast Wallet](https://blast-wallet.pages.dev), which finds who can still spend the tokens in a wallet, and helps to take the permission back.
+Also here: [Blast Wallet](https://blast-wallet.pages.dev), a whale tracker that shows every move of a million dollars or more on Bitcoin and Ethereum: from which wallet to which, how much, and hot or cold.
 
 ## Writing and video samples
 
