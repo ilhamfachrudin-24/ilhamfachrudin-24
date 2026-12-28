@@ -114,10 +114,9 @@ I rewrote it to check control first. The same example token went from **85, "low
 | --- | --- | --- |
 | [AI for Work & Career Readiness with Google AI Products](https://students.hacktiv8.com/certificates/1c894fa3-ad02-492e-b302-4b792687f0ca) | Hacktiv8 Indonesia | May 2026 |
 | Generative AI: basics and use | Codepolitan | May 2026 |
-| English Proficiency Test | Citra Buana Indonesia | April 2025 |
 | Website Copywriting | Website Maker | July 2026 |
 
-[See all nine](https://ilhamfachrudin.pages.dev/#certificates), issued to my full name, Ahmad Ilham Fachrudin Nur Yahya.
+[See all eight](https://ilhamfachrudin.pages.dev/#certificates), issued to my full name, Ahmad Ilham Fachrudin Nur Yahya.
 
 ## Tools I work with
 
