@@ -76,9 +76,9 @@ Every one of these is live, so you can open it and try it. The code is private; 
       <p><a href="https://blunder-radar.pages.dev">Open it</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ai-video-engine.pages.dev"><img src="assets/video.webp" alt="AI Video Engine, with its prompt builder" /></a>
+      <a href="https://ai-video-engine.pages.dev"><img src="assets/video.webp" alt="AI Video Engine, a clapperboard on a green screen" /></a>
       <h3>AI Video Engine</h3>
-      <p>Plan a short AI video, from the first hook to the last shot, and build its shot prompts on the page.</p>
+      <p>Turns one idea into shots, a moving storyboard and checked prompts, before you pay for a try.</p>
       <p><a href="https://ai-video-engine.pages.dev">Open it</a></p>
     </td>
   </tr>
