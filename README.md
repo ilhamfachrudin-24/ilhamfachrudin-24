@@ -9,7 +9,7 @@
 
 # Ilham Fachrudin
 
-**AI and crypto content creator**
+**AI and crypto video creator**
 
 I make AI and crypto easy to understand, in writing, short video and small web tools.
 
