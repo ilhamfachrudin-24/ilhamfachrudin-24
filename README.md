@@ -153,7 +153,7 @@ I rewrote it to check control first. The same example token went from **85, "low
 
 | For | Tools |
 | --- | --- |
-| **AI video** | Kling AI, HeyGen, Higgsfield, Canva AI, ElevenLabs, Google Flow, Veo, Leonardo AI |
+| **AI video** | Kling AI, HeyGen, Canva AI, ElevenLabs, Google Flow, Veo, Leonardo AI |
 | **Editing** | CapCut, Alight Motion |
 | **Research and writing** | ChatGPT, Claude, Gemini, Grok, DeepSeek, Meta AI |
 | **Web** | HTML, CSS, JavaScript, GitHub, Cloudflare Pages, AI coding tools |
