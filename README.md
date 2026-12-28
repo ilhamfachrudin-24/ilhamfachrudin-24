@@ -72,7 +72,7 @@ Every one of these is live, so you can open it and try it. The code is private; 
     <td width="50%" valign="top">
       <a href="https://blunder-radar.pages.dev"><img src="assets/blunder.webp" alt="Blunder Radar, showing a token scan as a coin in a glass tank" /></a>
       <h3>Blunder Radar</h3>
-      <p>Check a token on six networks before you buy it. Six checks shown as a 3D scene, accounts with Google sign-in, and an engine that looks for healthy tokens every minute.</p>
+      <p>Check a crypto token on six networks before you buy it. An engine also follows new tokens on Solana from birth, about 40 a minute, and shows who is behind the few that pass.</p>
       <p><a href="https://blunder-radar.pages.dev">Open it</a></p>
     </td>
     <td width="50%" valign="top">
@@ -100,7 +100,38 @@ Every one of these is live, so you can open it and try it. The code is private; 
 
 Also here: [Blast Wallet](https://blast-wallet.pages.dev), an interface prototype of a wallet that asks questions before you sign.
 
-For writing and video concepts, [see ten sample projects](https://ilhamfachrudin.pages.dev/simple#work). They use invented brands and briefs I set myself.
+## Writing and video samples
+
+Invented projects with briefs I set myself. Each page has the full script, copy or storyboard. The photos are made with AI.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ilhamfachrudin.pages.dev/work/scam-breakdown"><img src="assets/sample-scam-breakdown.webp" alt="A video frame about a fake airdrop, with the word unlimited circled" /></a>
+      <h3>Scam Breakdown</h3>
+      <p>Thirty-second videos that take one crypto scam apart at a time. <a href="https://ilhamfachrudin.pages.dev/work/scam-breakdown">Read it</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ilhamfachrudin.pages.dev/work/ask-first"><img src="assets/sample-ask-first.webp" alt="A typical wallet warning beside a clearer one" /></a>
+      <h3>Ask First</h3>
+      <p>Rewriting the wallet warnings people click past. <a href="https://ilhamfachrudin.pages.dev/work/ask-first">Read it</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ilhamfachrudin.pages.dev/work/token-map"><img src="assets/sample-token-map.webp" alt="A chart of tokens in circulation that jumps after month 12" /></a>
+      <h3>Token Map</h3>
+      <p>Why a cheap-looking token can be expensive, in one chart. <a href="https://ilhamfachrudin.pages.dev/work/token-map">Read it</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ilhamfachrudin.pages.dev/work/faceless-kitchen"><img src="assets/sample-faceless-kitchen.webp" alt="Six frames of a storyboard about fried noodles" /></a>
+      <h3>Faceless Kitchen</h3>
+      <p>A cooking video planned shot by shot for AI video tools. <a href="https://ilhamfachrudin.pages.dev/work/faceless-kitchen">Read it</a></p>
+    </td>
+  </tr>
+</table>
+
+[See all ten](https://ilhamfachrudin.pages.dev/simple#work)
 
 ## How I work: my own scanner gave risky tokens a pass
 
