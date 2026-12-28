@@ -13,7 +13,7 @@
 
 I make AI and crypto easy to understand, in writing, short video and small web tools.
 
-**[Portfolio](https://ilhamfachrudin.pages.dev)** &nbsp;&nbsp; **[CV](https://ilhamfachrudin.pages.dev/#cv)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/ilham-fachrudin-057077441/)** &nbsp;&nbsp; **[Email](mailto:ilhamfach1999@gmail.com?subject=Work%20with%20Ilham)**
+**[Portfolio](https://ilhamfachrudin.pages.dev)** &nbsp;&nbsp; **[CV](https://ilhamfachrudin.pages.dev/#cv)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/ilham-fachrudin-057077441/)** &nbsp;&nbsp; **[Behance](https://www.behance.net/IlhamFach24)** &nbsp;&nbsp; **[Email](mailto:ilhamfach1999@gmail.com?subject=Work%20with%20Ilham)**
 
 Open to remote roles, freelance projects and trial assignments in AI and crypto.
 
