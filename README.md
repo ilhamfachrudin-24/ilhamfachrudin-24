@@ -84,9 +84,9 @@ Every one of these is live, so you can open it and try it. The code is private; 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://crypto-hunter-app.pages.dev"><img src="assets/hunter.webp" alt="Crypto Hunter, with a scored airdrop campaign" /></a>
+      <a href="https://crypto-hunter-app.pages.dev"><img src="assets/hunter.webp" alt="Crypto Hunter, with project logos falling on parachutes" /></a>
       <h3>Crypto Hunter</h3>
-      <p>Score an airdrop on funding, backers, developers and risk, then track every task that is left.</p>
+      <p>An airdrop scanner. It finds projects that people use and that have no token yet, and checks a claim link before you open it.</p>
       <p><a href="https://crypto-hunter-app.pages.dev">Open it</a></p>
     </td>
     <td width="50%" valign="top">
