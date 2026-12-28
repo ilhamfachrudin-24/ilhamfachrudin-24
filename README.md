@@ -33,21 +33,21 @@ I run **Home IDE**, my own channel, with 1.3K followers and 12.6K likes on TikTo
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://www.youtube.com/shorts/_3SejVBgTCk"><img src="assets/money.webp" alt="A frame of the video The money machine" /></a>
-      <p><a href="https://www.youtube.com/shorts/_3SejVBgTCk"><b>The money machine</b></a></p>
+      <a href="https://www.youtube.com/shorts/7pVaLWlo9lM"><img src="assets/automation.webp" alt="A frame of the video: receipts rain on a shop owner at night" /></a>
+      <p><a href="https://www.youtube.com/shorts/7pVaLWlo9lM"><b>3 AI automation ideas for your daily work</b></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.youtube.com/shorts/88zVROp8q9I"><img src="assets/eiffel.webp" alt="A frame of the video The con man who sold the Eiffel Tower" /></a>
-      <p><a href="https://www.youtube.com/shorts/88zVROp8q9I"><b>The con man who sold the Eiffel Tower</b></a></p>
+      <a href="https://www.youtube.com/shorts/Bi6S4xr_gGI"><img src="assets/gold.webp" alt="A frame of the video: a gold king and a Bitcoin buyer" /></a>
+      <p><a href="https://www.youtube.com/shorts/Bi6S4xr_gGI"><b>Bitcoin vs gold: which loss could you survive?</b></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.youtube.com/shorts/G7pGH3GBaYM"><img src="assets/grape.webp" alt="A frame of the video Grape farm" /></a>
-      <p><a href="https://www.youtube.com/shorts/G7pGH3GBaYM"><b>Grape farm</b></a></p>
+      <a href="https://www.youtube.com/shorts/nUAoksVT3j4"><img src="assets/coin.webp" alt="A frame of the video: people stuck in a jar of cat coins" /></a>
+      <p><a href="https://www.youtube.com/shorts/nUAoksVT3j4"><b>The coin you can buy but never sell</b></a></p>
     </td>
   </tr>
 </table>
 
-More on [TikTok](https://www.tiktok.com/@home_ide112), [YouTube](https://www.youtube.com/@Home_IDE) and [Instagram](https://www.instagram.com/home_ide112/).
+[See all my videos, sorted by kind](https://ilhamfachrudin.pages.dev/simple#videos), or follow Home IDE on [TikTok](https://www.tiktok.com/@home_ide112), [YouTube](https://www.youtube.com/@Home_IDE) and [Instagram](https://www.instagram.com/home_ide112/).
 
 ## Products and projects
 
