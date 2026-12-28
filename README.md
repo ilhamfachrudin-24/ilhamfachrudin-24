@@ -98,7 +98,7 @@ Every one of these is live, so you can open it and try it. The code is private; 
   </tr>
 </table>
 
-Also here: [Blast Wallet](https://blast-wallet.pages.dev), an interface prototype of a wallet that asks questions before you sign.
+Also here: [Blast Wallet](https://blast-wallet.pages.dev), which finds who can still spend the tokens in a wallet, and helps to take the permission back.
 
 ## Writing and video samples
 
