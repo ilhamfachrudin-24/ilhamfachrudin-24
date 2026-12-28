@@ -3,7 +3,7 @@
 <a href="https://ilhamfachrudin.pages.dev">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-still.webp" />
-    <img src="assets/portfolio.webp" width="100%" alt="My portfolio: a desk at night. A flash drive leaves the shelf, plugs into the computer, and the project opens on the monitor." />
+    <img src="assets/portfolio.webp" width="100%" alt="My portfolio: a desk at night. A flash drive leaves the shelf, plugs into the computer, and Takarir opens on the monitor." />
   </picture>
 </a>
 
