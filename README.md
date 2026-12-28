@@ -90,9 +90,9 @@ Every one of these is live, so you can open it and try it. The code is private; 
       <p><a href="https://crypto-hunter-app.pages.dev">Open it</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://titan-votes.pages.dev"><img src="assets/titan.webp" alt="TITAN, with the votes of six AI models" /></a>
+      <a href="https://titan-votes.pages.dev"><img src="assets/titan.webp" alt="TITAN, a vault door with the votes of six AI models" /></a>
       <h3>TITAN</h3>
-      <p>Six AI models vote on a trade and a risk check has the last word. A prototype, not financial advice.</p>
+      <p>Six AI models vote on real crypto prices every four hours, with pretend money. Every wrong call is kept. Not financial advice.</p>
       <p><a href="https://titan-votes.pages.dev">Open it</a></p>
     </td>
   </tr>
