@@ -51,7 +51,7 @@ I run **Home IDE**, my own channel, with 1.3K followers and 12.6K likes on TikTo
 
 ## Products and projects
 
-Every one of these is live, so you can open it and try it. The code is private; I am happy to walk you through it in an interview.
+Every one of these is live, so you can open it and try it. Storydown is open source. The code of the others is private; I am happy to walk you through it in an interview.
 
 ### [Takarir](https://takarir.pages.dev)
 
@@ -64,6 +64,14 @@ Every one of these is live, so you can open it and try it. The code is private; 
 - Speech recognition, editing and MP4 export that run on the visitor's own computer
 
 **[Open Takarir](https://takarir.pages.dev)** &nbsp;&nbsp; **[Try the caption editor with a sample](https://takarir.pages.dev/app?sample)**
+
+### [Storydown](https://storydown.pages.dev), open source
+
+<a href="https://storydown.pages.dev"><img src="assets/storydown.webp" width="100%" alt="Storydown: a script on the left, and the storyboard that it became on the right" /></a>
+
+**Write a few plain lines, get a moving storyboard.** One line is one shot: who, where, how close and how the camera moves. It saves a video, a moving SVG or a printable sheet, and it works without AI.
+
+**[Write a storyboard](https://storydown.pages.dev)** &nbsp;&nbsp; **[Read the code](https://github.com/ilhamfachrudin-24/storydown)**
 
 ### More to try
 
