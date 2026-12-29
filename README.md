@@ -51,7 +51,7 @@ I run **Home IDE**, my own channel, with 1.3K followers and 12.6K likes on TikTo
 
 ## Products and projects
 
-Every one of these is live, so you can open it and try it. Storydown is open source. The code of the others is private; I am happy to walk you through it in an interview.
+Every one of these is live, so you can open it and try it. Storydown and Unlockline are open source. The code of the others is private; I am happy to walk you through it in an interview.
 
 ### [Takarir](https://takarir.pages.dev)
 
@@ -72,6 +72,14 @@ Every one of these is live, so you can open it and try it. Storydown is open sou
 **Write a few plain lines, get a moving storyboard.** One line is one shot: who, where, how close and how the camera moves. It saves a video, a moving SVG or a printable sheet, and it works without AI.
 
 **[Write a storyboard](https://storydown.pages.dev)** &nbsp;&nbsp; **[Read the code](https://github.com/ilhamfachrudin-24/storydown)**
+
+### [Unlockline](https://unlockline.pages.dev), open source
+
+<a href="https://unlockline.pages.dev"><img src="assets/unlockline.webp" width="100%" alt="Unlockline: five groups of tokens drawn as layers of ground, with a cliff after a year" /></a>
+
+**Paste a token schedule in plain words and see when the tokens unlock.** It names the day on which the supply jumps, and says so when a sentence of the whitepaper can be read in two ways. Facts from the text, not financial advice.
+
+**[Read a schedule](https://unlockline.pages.dev)** &nbsp;&nbsp; **[Read the code](https://github.com/ilhamfachrudin-24/unlockline)**
 
 ### More to try
 
